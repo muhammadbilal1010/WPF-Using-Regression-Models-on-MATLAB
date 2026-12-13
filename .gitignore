@@ -1,0 +1,11 @@
+# Confidential dataset files
+*.xlsx
+*.xls
+*.csv
+
+# MATLAB generated outputs
+Regression_Comparison_Results.csv
+Wind_Power_Predictions.csv
+*.asv
+*.m~
+slprj/
